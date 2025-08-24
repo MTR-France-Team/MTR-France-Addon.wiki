@@ -9,7 +9,7 @@ Because the MTR Wiki is useless, and the MTR Discord mod just told us to "do it 
 On this project, we had to learn from scratch how MTR works, and we want to give complete help on how to make addons and create custom content with our new functionalities (which, even if not out yet, will help the community).
 
 ## Table of Contents
-### MTR France Addon Content 
+### MTR France Addon Content
 * [TGV By Namco](https://github.com/Noob-at-everything/MTR-France-Addon/wiki/TGV's-By-Namco)
 * 
 * 
