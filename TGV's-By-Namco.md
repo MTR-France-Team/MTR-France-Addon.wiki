@@ -1,5 +1,5 @@
 # In MTR France Addon 2 type of TGV are presant in 1.0.0
-##  TGV "Atlantique"
+##  TGV "Atlantique" 
 ###  8 skin 
 * "Argent"
 * "Blanc"
@@ -16,3 +16,4 @@
 * "Carmillon"
 * "Orange"
 * "Poste"
+* (not real) "MTR France Addon"
